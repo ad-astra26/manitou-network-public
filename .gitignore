@@ -1,0 +1,28 @@
+# --- Rust (node/) ---
+target/
+**/target/
+*.rs.bk
+
+# --- Node / web (web/) ---
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# --- secrets (NEVER commit) ---
+*.pem
+*.key
+keypair*.json
+*.keystore
+id.json
+
+# --- os / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+*.swp
